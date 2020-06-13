@@ -1,4 +1,4 @@
-Langkah-langkah embuat program untuk menampilkan biodata menggunakan pemograman PHP :
+Langkah-langkah membuat program untuk menampilkan biodata menggunakan pemograman PHP :
 
 1. Nyalakan XAMPP
 ![4](https://user-images.githubusercontent.com/62317647/84574262-13425e80-ad5a-11ea-8628-049aaf8cdff6.PNG)
