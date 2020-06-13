@@ -33,3 +33,4 @@ Langkah-langkah embuat program untuk menampilkan biodata menggunakan pemograman 
 
 10.setelah semuanya selesai, buatlah repository baru pada github kemudian upload atau push datanya
 ![pushh](https://user-images.githubusercontent.com/62317647/84575026-2a377f80-ad5f-11ea-9b0c-f055b0297955.png)
+![nidie](https://user-images.githubusercontent.com/62317647/84575051-5521d380-ad5f-11ea-8014-181f42e22c51.png)
