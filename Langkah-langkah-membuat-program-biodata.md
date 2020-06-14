@@ -28,8 +28,8 @@ Langkah-langkah membuat program untuk menampilkan biodata menggunakan pemograman
 ![penyimpanan](https://user-images.githubusercontent.com/62317647/84574544-0a528c80-ad5c-11ea-8244-9ce34c4f8efd.PNG)
 
 9 Hasil dari coding formmhs seperti dibawah ini
-![hasilformmh](https://user-images.githubusercontent.com/62317647/84574959-d331aa80-ad5e-11ea-8adc-2bd7e894faf3.png)
-![jengjeng](https://user-images.githubusercontent.com/62317647/84574967-d88ef500-ad5e-11ea-9d74-deb0138a9401.png)
+![mhsrev2](https://user-images.githubusercontent.com/62317647/84584255-c6d93c00-adb6-11ea-8f06-4f54a0660419.PNG)
+![mhsrev1](https://user-images.githubusercontent.com/62317647/84584250-b1641200-adb6-11ea-8361-0f69c827fad1.PNG)
 
 10.setelah semuanya selesai, buatlah repository baru pada github kemudian upload atau push datanya
 ![pushh](https://user-images.githubusercontent.com/62317647/84575026-2a377f80-ad5f-11ea-9b0c-f055b0297955.png)
