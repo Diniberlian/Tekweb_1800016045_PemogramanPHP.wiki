@@ -13,7 +13,7 @@ Langkah-langkah membuat program untuk menampilkan biodata menggunakan pemograman
 4. Simpan di C > Htdoc > XAMPP 
 ![penyimpanan](https://user-images.githubusercontent.com/62317647/84574544-0a528c80-ad5c-11ea-8244-9ce34c4f8efd.PNG)
 
-5. Hasil dari coding Biodata sbb
+5. Hasil dari coding Biodata
 ![revbio1](https://user-images.githubusercontent.com/62317647/84584324-c42b1680-adb7-11ea-8e58-145ff1fdd5fe.PNG)
 ![revbio2](https://user-images.githubusercontent.com/62317647/84584325-c7260700-adb7-11ea-86a2-93a745c2a2be.PNG)
 
