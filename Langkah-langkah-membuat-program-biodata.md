@@ -23,8 +23,6 @@ Langkah-langkah membuat program untuk menampilkan biodata menggunakan pemograman
 7.Ketikan code formmhs html dan phpnya lalu simpan di C > Htdoc > XAMPP jika sudah maka hasilnya sbb
 ![check1](https://user-images.githubusercontent.com/62317647/84584401-c6da3b80-adb8-11ea-9cc9-f5de5676567c.PNG)
 ![hasilcheck1](https://user-images.githubusercontent.com/62317647/84584403-cb9eef80-adb8-11ea-8eff-075e463e2703.PNG)
-
-
 ![mhsrev2](https://user-images.githubusercontent.com/62317647/84584255-c6d93c00-adb6-11ea-8f06-4f54a0660419.PNG)
 ![mhsrev1](https://user-images.githubusercontent.com/62317647/84584250-b1641200-adb6-11ea-8361-0f69c827fad1.PNG)
 
