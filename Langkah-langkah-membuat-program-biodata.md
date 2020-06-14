@@ -14,6 +14,7 @@ Langkah-langkah membuat program untuk menampilkan biodata menggunakan pemograman
 ![penyimpanan](https://user-images.githubusercontent.com/62317647/84574544-0a528c80-ad5c-11ea-8244-9ce34c4f8efd.PNG)
 
 5. Hasil dari coding Biodata
+![revbio1](https://user-images.githubusercontent.com/62317647/84584466-9cd54900-adb9-11ea-8d42-17bf639dff57.PNG)
 
 ![revbio2](https://user-images.githubusercontent.com/62317647/84584469-a1016680-adb9-11ea-947e-1e5b8373b780.PNG)
 
