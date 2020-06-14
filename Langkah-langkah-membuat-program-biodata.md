@@ -14,8 +14,8 @@ Langkah-langkah membuat program untuk menampilkan biodata menggunakan pemograman
 ![penyimpanan](https://user-images.githubusercontent.com/62317647/84574544-0a528c80-ad5c-11ea-8244-9ce34c4f8efd.PNG)
 
 5. Hasil dari coding Biodata seperti dibawah ini
-![hasil biodata](https://user-images.githubusercontent.com/62317647/84574690-f9eee180-ad5c-11ea-9cf3-9ba69834f826.PNG)
-![tadaaa](https://user-images.githubusercontent.com/62317647/84574716-2d317080-ad5d-11ea-82da-8a7f72146c7e.PNG)
+![revbio1](https://user-images.githubusercontent.com/62317647/84584324-c42b1680-adb7-11ea-8e58-145ff1fdd5fe.PNG)
+![revbio2](https://user-images.githubusercontent.com/62317647/84584325-c7260700-adb7-11ea-86a2-93a745c2a2be.PNG)
 
 6 Lat 2 ketikan kode html dan php untuk menampilkan gambar seperti dibawah ini 
 ![SOAL NO 2](https://user-images.githubusercontent.com/62317647/84574837-15a6b780-ad5e-11ea-87c9-3b38d5dd2af9.png)
