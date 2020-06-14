@@ -20,17 +20,14 @@ Langkah-langkah membuat program untuk menampilkan biodata menggunakan pemograman
 6 Lat 2 ketikan kode html dan php untuk menampilkan gambar seperti dibawah ini 
 ![SOAL NO 2](https://user-images.githubusercontent.com/62317647/84574837-15a6b780-ad5e-11ea-87c9-3b38d5dd2af9.png)
 
-7.Ketikan code formmhs html dan php
-![mhsph1](https://user-images.githubusercontent.com/62317647/84574846-235c3d00-ad5e-11ea-8db2-0d346aa4ba4c.PNG)
-![mhsph2](https://user-images.githubusercontent.com/62317647/84574850-28b98780-ad5e-11ea-8f4a-6f455a47c3dc.PNG)
+7.Ketikan code formmhs html dan phpnya lalu simpan di C > Htdoc > XAMPP jika sudah maka hasilnya seperti dibawah ini
+![check1](https://user-images.githubusercontent.com/62317647/84584401-c6da3b80-adb8-11ea-9cc9-f5de5676567c.PNG)
+![hasilcheck1](https://user-images.githubusercontent.com/62317647/84584403-cb9eef80-adb8-11ea-8eff-075e463e2703.PNG)
 
-8.Simpan di C > Htdoc > XAMPP
-![penyimpanan](https://user-images.githubusercontent.com/62317647/84574544-0a528c80-ad5c-11ea-8244-9ce34c4f8efd.PNG)
 
-9 Hasil dari coding formmhs seperti dibawah ini
 ![mhsrev2](https://user-images.githubusercontent.com/62317647/84584255-c6d93c00-adb6-11ea-8f06-4f54a0660419.PNG)
 ![mhsrev1](https://user-images.githubusercontent.com/62317647/84584250-b1641200-adb6-11ea-8361-0f69c827fad1.PNG)
 
-10.setelah semuanya selesai, buatlah repository baru pada github kemudian upload atau push datanya
+8.setelah semuanya selesai, buatlah repository baru pada github kemudian upload atau push datanya
 ![pushh](https://user-images.githubusercontent.com/62317647/84575026-2a377f80-ad5f-11ea-9b0c-f055b0297955.png)
 ![nidie](https://user-images.githubusercontent.com/62317647/84575051-5521d380-ad5f-11ea-8014-181f42e22c51.png)
